@@ -1,0 +1,1 @@
+BOT_TOKEN = "Bu yerda sizning bot tokeningiz bo'lishi kerak"
